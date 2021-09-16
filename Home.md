@@ -20,8 +20,8 @@ I'm quite new to JavaScript, so this wiki will just be a summary of what I've ch
    - 10 potatoes, 2 gold nuggets. Boiled 18 and distilled 3 times.
    - Not good for you,-high alcohol, some poison, and some weakness.
 
-Ideas that have yet to be added-
-Piglin stew,
+- Ideas that have yet to be added-
+ - Piglin stew, Miner's high, all-nighter, several unnamed concepts.
 
 
 I hope you like this, Six, once I finish doing this and figuring out how to test it.
