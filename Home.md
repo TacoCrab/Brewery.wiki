@@ -21,7 +21,7 @@ I'm quite new to JavaScript, so this wiki will just be a summary of what I've ch
    - Not good for you,-high alcohol, some poison, and some weakness.
 
 - Ideas that have yet to be added-
- - Piglin stew, Miner's high, all-nighter, several unnamed concepts.
+ - Piglin stew, Miner's high, long night, several unnamed concepts.
 
 
 I hope you like this, Six, once I finish doing this and figuring out how to test it.
