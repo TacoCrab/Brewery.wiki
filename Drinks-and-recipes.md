@@ -1,0 +1,22 @@
+- Added ender tea
+   - Causes Night vision, poison, and weakness. Minor alc. content.
+   - Made with 10 ender pearls cooked for 5 minutes and distilled once.
+- Added Glowberry wine
+   - More difficult than normal wine.
+   - Good quality causes moderate regeneration and night vision.
+   - Made by adding 7 glow berries and 2 glowstone dust, letting cook 12, then age 18 years in an acacia barrel.
+- Added Beggar's Stew
+   - At lower tiers, it's not that healthy. At higher tiers, it will keep you alive.
+   - Low quality causes weakness, higher quality will cause significant health gain and resistance.
+   - Made by cooking 5 bones and 8 rotten flesh for 10 minutes, and then distilling once to remove the fleshy bits.
+- Added the optional recipe, fiery whisky
+   - High alc. content.
+   - Made by chucking 10 wheat and 2 blaze powder into a cauldron, boiling 12 minutes, distilling 3 times, and aging 18 days in spruce.
+- Added the optional Golden Vodka
+   - 10 potatoes, 2 gold nuggets. Boiled 18 and distilled 3 times.
+   - Not good for you,-high alcohol, some poison, and some weakness.
+
+#TODO- Banshee's breath, Piglin ale
+
+- Ideas that have yet to be added-
+ - Miner's high, long night, Six's soda, several unnamed concepts.
