@@ -1,4 +1,4 @@
-- Added ender tea
+   - Added ender tea
    - Causes Night vision, poison, and weakness. Minor alc. content.
    - Made with 10 ender pearls cooked for 5 minutes and distilled once.
 - Added Glowberry wine
@@ -16,7 +16,7 @@
    - 10 potatoes, 2 gold nuggets. Boiled 18 and distilled 3 times.
    - Not good for you,-high alcohol, some poison, and some weakness.
 
-#TODO- Banshee's breath, Piglin ale
+### TODO- Banshee's breath, Piglin ale
 
 - Ideas that have yet to be added-
  - Miner's high, long night, Six's soda, several unnamed concepts.
