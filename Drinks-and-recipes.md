@@ -27,7 +27,9 @@
    -Cooked 22 mins aged a day.
    - Potion of get you quite drunk
    - Some slowness due to all the snow
-(I'm tired, it's Monday, I'll make these 2 better sometime)
+   - VERY hard recipe, quite easy to mess up.
+
+(I'm tired, it's Monday, I'll make these 2 better sometimes)
 
 - Ideas that have yet to be added-
  - Miner's high, long night, Six's soda, Ifrit's concoction, Scallywag rum, several unnamed concepts.
