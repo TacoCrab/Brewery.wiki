@@ -16,7 +16,18 @@
    - 10 potatoes, 2 gold nuggets. Boiled 18 and distilled 3 times.
    - Not good for you,-high alcohol, some poison, and some weakness.
 
-### TODO- Banshee's breath, Piglin ale
+
+- Added Piglin Ale
+   - 4 warts, blaze powder, and some gold nuggets
+   - cooked 14, aged 15 in crimson wood
+   -fire resistance and a moderate alc content.
+
+- Added Banshee's brew
+   - 3 snow, Snow, ghast tears, 2 magma cream.
+   -Cooked 22 mins aged a day.
+   - Potion of get you quite drunk
+   - Some slowness due to all the snow
+(I'm tired, it's Monday, I'll make these 2 better sometime)
 
 - Ideas that have yet to be added-
- - Miner's high, long night, Six's soda, several unnamed concepts.
+ - Miner's high, long night, Six's soda, Ifrit's concoction, Scallywag rum, several unnamed concepts.
