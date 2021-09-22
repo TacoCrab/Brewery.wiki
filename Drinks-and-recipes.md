@@ -12,6 +12,7 @@
      - Brewed 4 minutes for maximum potency
    - Makes a mining potion once finished.
      - Haste, night vision, etc.
+- Added Long Night
 ## Alcoholic
 - Added Glowberry wine
    - More difficult than normal wine.
@@ -28,7 +29,7 @@
 - Added Piglin Ale
    - 4 warts, blaze powder, and some gold nuggets
    - cooked 14, aged 15 in crimson wood
-   -fire resistance and a moderate alc content.
+   - fire resistance and a moderate alc content.
 
 - Added Banshee's brew
    - 3 snow, Snow, ghast tears, 2 magma cream.
