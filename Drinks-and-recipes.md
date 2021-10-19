@@ -13,6 +13,8 @@
    - Makes a mining potion once finished.
      - Haste, night vision, etc.
 - Added Long Night
+   - Made with a lot of coffee beans.
+   - Keeps you up and awake for *quite* a while.
 ## Alcoholic
 - Added Glowberry wine
    - More difficult than normal wine.
